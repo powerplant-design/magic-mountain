@@ -3,6 +3,18 @@
     --green: #00683a;
 }
 
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
 h1::selection,
 h2::selection,
 h3::selection,
@@ -78,16 +90,6 @@ h1 {
     letter-spacing: -3px;
     line-height: 0.9;
     margin: 0;
-}
-
-h2 {
-    color: var(--white);
-    font-family: "Callina-Script";
-    font-size: 4.2rem;
-}
-
-.nope-desktop {
-    display: none;
 }
 
 .container {
@@ -208,10 +210,6 @@ footer a:hover {
         scroll-snap-align: center;
     }
 
-    .nope-desktop {
-        display: inline;
-    }
-
     .hero {
         min-height: 90vh;
     }
@@ -224,6 +222,10 @@ footer a:hover {
 
     h1 {
         font-size: 3.6rem;
+    }
+
+    .container {
+        padding-bottom: 15vh;
     }
 
     .nope,
